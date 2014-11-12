@@ -76,29 +76,29 @@ TMHMCompatibility=31E898 'Location of the TM/HM compatibility data.
 
 MoveTutorCompatibility=615048 'Location of the Move Tutor compatibility data.
 
-EnemyYTable=300D38
+EnemyYTable=300D38 'Table that defines how high the opponents Pokémon is in battle.
 
-PlayerYTable=3021D8
+PlayerYTable=3021D8 'Table that defines how high your Pokémon is in battle.
 
-EnemyAltitudeTable=305DCC
+EnemyAltitudeTable=305DCC 'Table that defines whether your opponent's Pokémon has a shadow? (It's been a while since I've played with these.)
 
-AttackData=31C898
+AttackData=31C898 'Location of the attack data.
 
-ContestMoveData=58C2B4
+ContestMoveData=58C2B4 'Location of the contest move data.
 
-ContestMoveEffectData=58CDCC
+ContestMoveEffectData=58CDCC 'Location of the contest move effects.
 
-AttackDescriptionTable=61C524
+AttackDescriptionTable=61C524 'Location of the table of pointers to the attack descriptions.
 
-AbilityDescriptionTable=31BAD4
+AbilityDescriptionTable=31BAD4 'Location of the table of pointers to the ability descriptions.
 
-StarterPokemon=5B1DF8
+StarterPokemon=5B1DF8 'Location of the starter Pokémon. (Currently RSE only)
 
-StarterPokemonLevel=B1178
+StarterPokemonLevel=B1178 'Location of the Level of the starter Pokémon. (Currently RSE only)
 
-StarterEncounterPokemon=32706
+StarterEncounterPokemon=32706 'Location of the Pokémon you fight in the starter event. (Currently RSE only)
 
-StarterEncounterPokemonLevel=32714
+StarterEncounterPokemonLevel=32714 'Level of the Pokémon you fight in the starter event. (Currently RSE only)
 
 AttackAnimationTable=2C8D6C
 
