@@ -130,99 +130,20 @@ VerdanturfBattleTentPokemon=5DEC28 'Location of the Pokémon data for the Verdan
 
 FallarborBattleTentPokemon=5DF96C 'Location of the Pokémon data for the Fallarbor Battle tent.
 
-NumberOfBattleFrontierPokemon=882
+NumberOfBattleFrontierPokemon=882 'Number of Pokémon in the battle Frontier.
 
-NumberOfSlateportBattleTentPokemon=70
+NumberOfSlateportBattleTentPokemon=70 'Number of Pokémon in the Slateport Battle Tent.
 
-NumberOfVerdanturfBattleTentPokemon=45
+NumberOfVerdanturfBattleTentPokemon=45 'Number of Pokémon in the Verdanturf Battle Tent.
 
-NumberOfFallarborBattleTentPokemon=45
+NumberOfFallarborBattleTentPokemon=45 'Number of Pokémon in the Fallarbor Battle Tent.
 
-BattleFrontierHeldItems=5CECB0
+BattleFrontierHeldItems=5CECB0 'Location of the items that can be held by Pokémon in the Battle frontier.
 
-NumberOfBattlefrontierHeldItems=62
+NumberOfBattlefrontierHeldItems=62 'Number of items in the list of battle frontier held items.
 
-NumberOfTilesInTilset3DF71C=8F
+NumberOfTilesInTilsetXXXXXX=8F 'Number of tiles in a specific tileset.(HEX VALUE!)
 
-NumberOfTilesInTilset3DF734=15D
-
-NumberOfTilesInTilset3DF74C=17A
-
-NumberOfTilesInTilset3DF764=197
-
-NumberOfTilesInTilset3DF77C=1FF
-
-NumberOfTilesInTilset3DF794=1B8
-
-NumberOfTilesInTilset3DF7AC=16F
-
-NumberOfTilesInTilset3DF7C4=117
-
-NumberOfTilesInTilset3DF7DC=15F
-
-NumberOfTilesInTilset3DF7F4=1C7
-NumberOfTilesInTilset3DF80C=A7
-NumberOfTilesInTilset3DF824=CA
-NumberOfTilesInTilset3DF83C=FE
-NumberOfTilesInTilset3DF86C=1FF
-NumberOfTilesInTilset3DF884=C6
-NumberOfTilesInTilset3DF89C=120
-NumberOfTilesInTilset3DF8B4=E7
-NumberOfTilesInTilset3DF8CC=19D
-NumberOfTilesInTilset3DF8E4=39
-NumberOfTilesInTilset3DF8FC=67
-NumberOfTilesInTilset3DF914=65
-NumberOfTilesInTilset3DF92C=9E
-NumberOfTilesInTilset3DF944=79
-NumberOfTilesInTilset3DF95C=FF
-NumberOfTilesInTilset3DF974=37
-NumberOfTilesInTilset3DF98C=47
-NumberOfTilesInTilset3DF9A4=43
-NumberOfTilesInTilset3DF9BC=1FF
-NumberOfTilesInTilset3DF9D4=F7
-NumberOfTilesInTilset3DF9EC=52
-NumberOfTilesInTilset3DFA04=143
-NumberOfTilesInTilset3DFA1C=143
-NumberOfTilesInTilset3DFA34=143
-NumberOfTilesInTilset3DFA4C=143
-NumberOfTilesInTilset3DFA64=26
-NumberOfTilesInTilset3DFA7C=3A
-NumberOfTilesInTilset3DFA94=25
-NumberOfTilesInTilset3DFAAC=8F
-NumberOfTilesInTilset3DFAC4=E8
-NumberOfTilesInTilset3DFADC=8E
-NumberOfTilesInTilset3DFAF4=C3
-NumberOfTilesInTilset3DFB0C=9D
-NumberOfTilesInTilset3DFB24=EB
-NumberOfTilesInTilset3DFB3C=DF
-NumberOfTilesInTilset3DFB54=79
-NumberOfTilesInTilset3DFB6C=1FF
-NumberOfTilesInTilset3DFB84=5F
-NumberOfTilesInTilset3DFB9C=52
-NumberOfTilesInTilset3DFBB4=44
-NumberOfTilesInTilset3DFBCC=95
-NumberOfTilesInTilset3DFBE4=3C
-NumberOfTilesInTilset3DFBFC=BC
-NumberOfTilesInTilset3DFC14=47
-NumberOfTilesInTilset3DFC2C=74
-NumberOfTilesInTilset3DFC44=FB
-NumberOfTilesInTilset3DFC7C=14B
-NumberOfTilesInTilset3DFC94=1FF
-NumberOfTilesInTilset3DFCAC=19E
-NumberOfTilesInTilset3DFCC4=1AA
-NumberOfTilesInTilset3DFCDC=15F
-NumberOfTilesInTilset3DFCF4=15B
-NumberOfTilesInTilset3DFD0C=B0
-NumberOfTilesInTilset3DFD24=DC
-NumberOfTilesInTilset3DFD3C=19D
-NumberOfTilesInTilset3DFD54=34
-NumberOfTilesInTilset3DFD6C=42
-NumberOfTilesInTilset3DFD84=1CF
-NumberOfTilesInTilset3DFD9C=1C2
-NumberOfTilesInTilset3DFDB4=5D
-NumberOfTilesInTilset3DFDCC=10C
-NumberOfTilesInTilset3DFDE4=42
-NumberOfTilesInTilset3DFDFC=30
 IconPals=DDE1F8
 CryConversionTable=31F61C
 ShadowFronts=1000000
