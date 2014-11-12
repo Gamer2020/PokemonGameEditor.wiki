@@ -154,9 +154,12 @@ ShadowPals=1002660 'Not currently released. This is for Shadow Pokémon.
 
 ShadowBacks=1007320 'Not currently released. This is for Shadow Pokémon.
 
-JamboLearnableMovesTerm=0000FF
-StartSearchingForSpaceOffset=E3CF64
-FreeSpaceSearchInterval=100
+JamboLearnableMovesTerm=0000FF 'Terminator used by Jambo51's move hack. (HEX VALUE!)
+
+StartSearchingForSpaceOffset=E3CF64 'Location to start searching for free space.
+
+FreeSpaceSearchInterval=100 'Interval used in searching for free space.
+
 NumberOfEvolutionsPerPokemon=5
 NumberOfEvolutionTypes=15
 EvolutionName0=None
