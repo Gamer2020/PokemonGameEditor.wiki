@@ -142,13 +142,18 @@ BattleFrontierHeldItems=5CECB0 'Location of the items that can be held by Pokém
 
 NumberOfBattlefrontierHeldItems=62 'Number of items in the list of battle frontier held items.
 
-NumberOfTilesInTilsetXXXXXX=8F 'Number of tiles in a specific tileset.(HEX VALUE!)
+NumberOfTilesInTilsetXXXXXX=8F 'Number of tiles in a specific tileset. (HEX VALUE!)
 
-IconPals=DDE1F8
-CryConversionTable=31F61C
-ShadowFronts=1000000
-ShadowPals=1002660
-ShadowBacks=1007320
+IconPals=DDE1F8 'Location of the pals used by the icons.
+
+CryConversionTable=31F61C 'Location of the "cry conversion" table.
+
+ShadowFronts=1000000 'Not currently released. This is for Shadow Pokémon.
+
+ShadowPals=1002660 'Not currently released. This is for Shadow Pokémon.
+
+ShadowBacks=1007320 'Not currently released. This is for Shadow Pokémon.
+
 JamboLearnableMovesTerm=0000FF
 StartSearchingForSpaceOffset=E3CF64
 FreeSpaceSearchInterval=100
