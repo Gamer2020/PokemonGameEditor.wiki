@@ -160,37 +160,89 @@ StartSearchingForSpaceOffset=E3CF64 'Location to start searching for free space.
 
 FreeSpaceSearchInterval=100 'Interval used in searching for free space.
 
-NumberOfEvolutionsPerPokemon=5
-NumberOfEvolutionTypes=15
+NumberOfEvolutionsPerPokemon=5 'Number of evolutions that each Pokémon has.
+
+NumberOfEvolutionTypes=15 'Number of evolution types.
+
+EvolutionNamex=None 'This defines the name of an evolution. If you add new evolution types you must add a name for them.
+
+'The following are the default evolution names.
+
 EvolutionName0=None
+
 EvolutionName1=Happiness
+
 EvolutionName2=Happiness (Day)
+
 EvolutionName3=Happiness (Night)
+
 EvolutionName4=Level
+
 EvolutionName5=Trade
+
 EvolutionName6=Trade w/ Item
+
 EvolutionName7=Item
+
 EvolutionName8=Atk > Def
+
 EvolutionName9=Atk = Def
+
 EvolutionName10=Atk < Def
+
 EvolutionName11=High Personality
+
 EvolutionName12=Low Personality
+
 EvolutionName13=Allow Pokemon Creation
-EvolutionName14=Create Extra Pokemon
+
+EvolutionName14=Create Extra Pokémon
+
 EvolutionName15=Max Beauty
+
+'You also have to define the parameters that an evolution uses.
+
+'The following is a list of the ones already implemented.
+
+none 'This is used for no evolution. You should not need it as it is only used for the none "evolution type".
+
+evolvesbutnoparms 'This is used for evolution methods that require no parameters.
+
+level 'This is for evolutions that use level as a parameter.
+
+item 'This is for evolutions that use item as a parameter.
+
+
+'The following are the default evolution Parameters.
+
 Evolution0Param=none
+
 Evolution1Param=evolvesbutnoparms
+
 Evolution2Param=evolvesbutnoparms
+
 Evolution3Param=evolvesbutnoparms
+
 Evolution4Param=level
+
 Evolution5Param=evolvesbutnoparms
+
 Evolution6Param=item
+
 Evolution7Param=item
+
 Evolution8Param=evolvesbutnoparms
+
 Evolution9Param=evolvesbutnoparms
+
 Evolution10Param=evolvesbutnoparms
+
 Evolution11Param=evolvesbutnoparms
+
 Evolution12Param=evolvesbutnoparms
+
 Evolution13Param=evolvesbutnoparms
+
 Evolution14Param=level
+
 Evolution15Param=evolvesbutnoparms
