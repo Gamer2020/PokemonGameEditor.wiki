@@ -6,22 +6,35 @@ Here is a list explaining the parameters in the roms.ini!
 
 [BPEE] 'The header of the game should be the first thing defined. This should be left the same as the original headers to better help identify what version you are using.
 
-ROMName=Pokémon Emerald (English)'This can be anything. It is a name for your benefit.
+ROMName=Pokémon Emerald (English) 'This can be anything. It is a name for your benefit.
 
-ItemData=5839A0
-AttackNames=31977C
-TMData=616040
-ItemIMGData=614410
-NumberOfItems=377
-NumberOfAttacks=354
-MoveTutorAttacks=61500C
-PokemonNames=3185C8
-NumberOfPokemon=412
-NationalDexTable=31DC82
-SecondDexTable=31D94C
-PokedexData=56B5B0
-NumberOfDexEntries=387
-PokemonData=3203CC
+ItemData=5839A0 'Location of the item data.
+
+AttackNames=31977C 'Location of the attack names.
+
+TMData=616040 'Location of the TM/HM data.
+
+ItemIMGData=614410 'Location of the pointers to the item images.
+
+NumberOfItems=377 'Number of items in the game.
+
+NumberOfAttacks=354 'Number of attacks in the game.
+
+MoveTutorAttacks=61500C 'Location of the attacks taught by move tutors.
+
+PokemonNames=3185C8 'Location of the Pokémon names.
+
+NumberOfPokemon=412 'Number of Pokémon in the game.
+
+NationalDexTable=31DC82 'Location of the national Pokedex table.
+
+SecondDexTable=31D94C 'Location of the secondary Pokedex table.
+
+PokedexData=56B5B0 'Location of the Pokedex table.
+
+NumberOfDexEntries=387 'Number of Pokedex entries.
+
+PokemonData=3203CC 'Location of the Pokémon data.
 AbilityNames=31B6DB
 NumberOfAbilities=78
 Pointer2PointersToMapBanks=84AA4
