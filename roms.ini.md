@@ -58,16 +58,24 @@ PokemonNormalPal=303678 'Location of the Pokémon normal pal table.
 
 PokemonShinyPal=304438 'Location of the Pokémon shiny pal table.
 
-PokemonAnimations=30A18C 'Location of the Pokémon animations. (Currently Emerald only.)
+PokemonAnimations=30A18C 'Location of the Pokémon animations. (Currently Emerald only)
 
-IconPointerTable=57BCA8
-IconPalTable=57C388
-CryTable=69DCF4
-FootPrintTable=56E694
-PokemonAttackTable=32937C
-PokemonEvolutions=32531C
-TMHMCompatibility=31E898
-MoveTutorCompatibility=615048
+IconPointerTable=57BCA8 'Location of the pointers to the Pokémon icons.
+
+IconPalTable=57C388 'Location of the table of pal definitions for the icons.
+
+CryTable=69DCF4 'Location of the cry table.
+
+FootPrintTable=56E694 'Location of the table of pointers to the footprints.
+
+PokemonAttackTable=32937C 'Location of the table of pointers to the attacks that are learned by leveling up.
+
+PokemonEvolutions=32531C 'Location of the Pokémon evolutions.
+
+TMHMCompatibility=31E898 'Location of the TM/HM compatibility data.
+
+MoveTutorCompatibility=615048 'Location of the Move Tutor compatibility data.
+
 EnemyYTable=300D38
 PlayerYTable=3021D8
 EnemyAltitudeTable=305DCC
