@@ -100,35 +100,35 @@ StarterEncounterPokemon=32706 'Location of the Pokémon you fight in the starter
 
 StarterEncounterPokemonLevel=32714 'Level of the Pokémon you fight in the starter event. (Currently RSE only)
 
-AttackAnimationTable=2C8D6C
+AttackAnimationTable=2C8D6C 'Location of the pointer table of attack animations.
 
-BattleFrontierTrainers=5D5ACC
+BattleFrontierTrainers=5D5ACC 'Location of the Battle Frontier Trainer data. (Currently RSE only)
 
-SlateportBattleTentTrainers=5DDA14
+SlateportBattleTentTrainers=5DDA14 'Location od the Slatport Battle Tent data. (Currently Emerald only)
 
-VerdanturfBattleTentTrainers=5DE610
+VerdanturfBattleTentTrainers=5DE610 'Location od the Verdanturf Battle Tent data. (Currently Emerald only)
 
-FallarborBattleTentTrainers=5DF084
+FallarborBattleTentTrainers=5DF084 'Location od the Fallarbor Battle Tent data. (Currently Emerald only)
 
-NumberOfBattleFrontierTrainers=300
+NumberOfBattleFrontierTrainers=300 'Number of trainers in the Battle Frontier.
 
-NumberOfSlateportBattleTentTrainers=70
+NumberOfSlateportBattleTentTrainers=70 'Number of trainers in the Slateport battle tent.
 
-NumberOfVerdanturfBattleTentTrainers=30
+NumberOfVerdanturfBattleTentTrainers=30 'Number of trainers in the Verdanturf Battle tent.
 
-NumberOfFallarborBattleTentTrainers=30
+NumberOfFallarborBattleTentTrainers=30 'Number of trainers in the Fallarbor battle tent.
 
-TrainerClasses=30FCD4
+TrainerClasses=30FCD4 'Location of the Trainer class names.
 
-NumberOfTrainerClasses=65
+NumberOfTrainerClasses=65 'Number of trainer classes.
 
-BattleFrontierPokemon=5D97BC
+BattleFrontierPokemon=5D97BC 'Location of the Pokémon data for the battle frontier.
 
-SlateportBattleTentPokemon=5DE02C
+SlateportBattleTentPokemon=5DE02C 'Location of the Pokémon data for the Slateport Battle tent.
 
-VerdanturfBattleTentPokemon=5DEC28
+VerdanturfBattleTentPokemon=5DEC28 'Location of the Pokémon data for the Verdanturf Battle tent.
 
-FallarborBattleTentPokemon=5DF96C
+FallarborBattleTentPokemon=5DF96C 'Location of the Pokémon data for the Fallarbor Battle tent.
 
 NumberOfBattleFrontierPokemon=882
 
