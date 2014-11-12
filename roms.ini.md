@@ -35,84 +35,31 @@ PokedexData=56B5B0 'Location of the Pokedex table.
 NumberOfDexEntries=387 'Number of Pokedex entries.
 
 PokemonData=3203CC 'Location of the Pokémon data.
-AbilityNames=31B6DB
-NumberOfAbilities=78
-Pointer2PointersToMapBanks=84AA4
-OriginalBankPointer0=485D60
-OriginalBankPointer1=485E44
-OriginalBankPointer2=485E58
-OriginalBankPointer3=485E6C
-OriginalBankPointer4=485E84
-OriginalBankPointer5=485EA0
-OriginalBankPointer6=485EC0
-OriginalBankPointer7=485EE4
-OriginalBankPointer8=485F00
-OriginalBankPointer9=485F1C
-OriginalBankPointer10=485F54
-OriginalBankPointer11=485F74
-OriginalBankPointer12=485FB8
-OriginalBankPointer13=485FE0
-OriginalBankPointer14=48603C
-OriginalBankPointer15=486070
-OriginalBankPointer16=4860AC
-OriginalBankPointer17=4860E8
-OriginalBankPointer18=4860F0
-OriginalBankPointer19=4860F8
-OriginalBankPointer20=486100
-OriginalBankPointer21=48610C
-OriginalBankPointer22=486110
-OriginalBankPointer23=486114
-OriginalBankPointer24=486118
-OriginalBankPointer25=4862C8
-OriginalBankPointer26=4863BC
-OriginalBankPointer27=486520
-OriginalBankPointer28=486528
-OriginalBankPointer29=48652C
-OriginalBankPointer30=486560
-OriginalBankPointer31=486564
-OriginalBankPointer32=486568
-OriginalBankPointer33=486574
-NumberOfMapsInBank0=56
-NumberOfMapsInBank1=4
-NumberOfMapsInBank2=4
-NumberOfMapsInBank3=5
-NumberOfMapsInBank4=6
-NumberOfMapsInBank5=7
-NumberOfMapsInBank6=8
-NumberOfMapsInBank7=6
-NumberOfMapsInBank8=6
-NumberOfMapsInBank9=13
-NumberOfMapsInBank10=7
-NumberOfMapsInBank11=16
-NumberOfMapsInBank12=9
-NumberOfMapsInBank13=22
-NumberOfMapsInBank14=12
-NumberOfMapsInBank15=14
-NumberOfMapsInBank16=14
-NumberOfMapsInBank17=1
-NumberOfMapsInBank18=1
-NumberOfMapsInBank19=1
-NumberOfMapsInBank20=2
-NumberOfMapsInBank21=0
-NumberOfMapsInBank22=0
-NumberOfMapsInBank23=0
-NumberOfMapsInBank24=107
-NumberOfMapsInBank25=60
-NumberOfMapsInBank26=88
-NumberOfMapsInBank27=1
-NumberOfMapsInBank28=0
-NumberOfMapsInBank29=12
-NumberOfMapsInBank30=0
-NumberOfMapsInBank31=0
-NumberOfMapsInBank32=2
-NumberOfMapsInBank33=0
-MapLabelData=5A1480
-NumberOfMapLabels=213
-PokemonFrontSprites=301418
-PokemonBackSprites=3028B8
-PokemonNormalPal=303678
-PokemonShinyPal=304438
-PokemonAnimations=30A18C
+
+AbilityNames=31B6DB 'Location of the ability names.
+
+NumberOfAbilities=78 'Number of abilities.
+
+Pointer2PointersToMapBanks=84AA4 'The pointer to the table of pointers of map banks.
+
+OriginalBankPointerX=485D60 'The bank pointers from a clean ROM are included in the ini to help better detect when a pointer has been changed.
+
+NumberOfMapsInBankX=56 'In a clean ROM the number of maps in the bank.
+
+MapLabelData=5A1480 'Location of the map labels.
+
+NumberOfMapLabels=213 'Number of map labels.
+
+PokemonFrontSprites=301418 'Location of the Pokémon front sprites.
+
+PokemonBackSprites=3028B8 'Location of the Pokémon back sprites.
+
+PokemonNormalPal=303678 'Location of the Pokémon normal pal table.
+
+PokemonShinyPal=304438 'Location of the Pokémon shiny pal table.
+
+PokemonAnimations=30A18C 'Location of the Pokémon animations. (Currently Emerald only.)
+
 IconPointerTable=57BCA8
 IconPalTable=57C388
 CryTable=69DCF4
