@@ -246,3 +246,21 @@ Evolution13Param=evolvesbutnoparms
 Evolution14Param=level
 
 Evolution15Param=evolvesbutnoparms
+
+These are all the available evolution conditions.
+
+"none"
+
+"evolvesbutnoparms"
+
+"level"
+
+"item"
+
+"attack"
+
+"mapname"
+
+"species"
+
+"bankandmap"
